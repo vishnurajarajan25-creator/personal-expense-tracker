@@ -1,0 +1,13 @@
+I’m excited to share my Python Capstone Project: Personal Expense Tracker!
+
+This beginner-friendly web application is built using Python and Flask. It helps users:
+- Record income and expenses
+- View transaction history
+- Calculate total income, expenses and current balance
+- Save transactions using JSON storage
+
+I also practised modular Python code, input validation, exception handling and application logging.
+
+This project helped me strengthen my Python fundamentals and understand how a simple web application works.
+
+#Python #Flask #WebDevelopment #CapstoneProject #LearningByDoing
